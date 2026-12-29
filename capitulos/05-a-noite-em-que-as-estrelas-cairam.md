@@ -1,5 +1,7 @@
 # Capítulo 5 — A Noite em Que as Estrelas Caíram
 
+![O Zé, a Missy e o Fumaça a pôr as estrelas de volta no céu](../ilustracoes/05-estrelas.svg)
+
 Aconteceu na última noite do verão.
 
 O Zé e a Missy estavam deitados no telhado do castelo com o Fumaça, a olhar para o céu, quando a Missy se sentou e apontou.

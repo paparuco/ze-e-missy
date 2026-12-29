@@ -1,5 +1,7 @@
 # Capítulo 3 — O Mapa Que Se Desenhava Sozinho
 
+![O Zé e a Missy à porta da Biblioteca das Coisas Perdidas](../ilustracoes/03-mapa.svg)
+
 Na biblioteca do castelo, atrás dos livros que ninguém lia, o Zé encontrou um mapa.
 
 Estava em branco.

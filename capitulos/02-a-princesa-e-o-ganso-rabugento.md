@@ -1,5 +1,7 @@
 # Capítulo 2 — A Princesa e o Ganso Rabugento
 
+![A Missy a ler para o Gustavo, o ganso, ao portão do castelo](../ilustracoes/02-ganso.svg)
+
 Todos os reinos têm um guarda à porta.
 
 O Vale das Flores tinha o Gustavo.

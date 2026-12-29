@@ -1,5 +1,7 @@
 # Capítulo 4 — O Dragão Que Perdeu o Fogo
 
+![O Fumaça, o dragão, a tostar um marshmallow para o Zé e a Missy](../ilustracoes/04-dragao.svg)
+
 Uma manhã, um dragão aterrou no jardim do castelo e esmagou as rosas preferidas do Rei.
 
 Não era um dragão grande. Era mais ou menos do tamanho de um cavalo, com escamas verdes, asas pequenas e olhos muito tristes. E quando tentou rugir, só saiu uma nuvenzinha de fumo e uma tosse.

@@ -1,5 +1,7 @@
 # Capítulo 1 — O Cavaleiro Que Tinha Medo do Escuro
 
+![O Zé e a Missy na cama, com o ratinho de meia na cabeça](../ilustracoes/01-escuro.svg)
+
 O Zé era um cavaleiro corajoso.
 
 Conseguia trepar à árvore mais alta do jardim. Conseguia montar o Trovão sem se agarrar. Conseguia até comer sopa com espinafres e fazer só uma careta pequenina.
